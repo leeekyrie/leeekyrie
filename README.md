@@ -1,11 +1,11 @@
 # Hi, I'm Kunyang Lee
 
-Cross-platform engineer with 10+ years of experience across **Android**, **iOS**, and **JavaScript/TypeScript**.
+Engineer with 10+ years of experience across **mobile**, **frontend**, and **backend**, with a focus on cross-platform infrastructure.
 
 Currently the **Owner & Tech Lead** of [Sparkling](https://github.com/tiktok/sparkling), TikTok's open-source cross-platform framework.
 
-- Focused on **React Native**, **WebView**, **Lynx**, **Node.js**, **WASM**, and **WebGL**.
-- Strong hands-on experience in both **Android Native** and **iOS Native** development.
+- Core areas include **React Native**, **WebView**, **Lynx**, **Android**, **Node.js**, and **WebGL**.
+- Built and shipped cross-layer systems spanning **client runtime**, **backend services**, **developer tooling**, and **CI/CD workflows**.
 
 ## Stack
 
